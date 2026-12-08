@@ -4,7 +4,7 @@
 ![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-scraping-4B8BBE)
 ![pandas](https://img.shields.io/badge/pandas-data-150458?logo=pandas&logoColor=white)
 
-**▶ Try it now, no install:** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MrRajput007/trip-advisor-web-scrap-and-review-/blob/main/tripadvisor_scraper.ipynb)
+**▶ Try it now, no install:** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Alpha-analyst/trip-advisor-web-scrap-and-review-/blob/main/tripadvisor_scraper.ipynb)
 
 A Python scraper that collects guest reviews from TripAdvisor hotel pages and saves them as a clean dataset for **sentiment analysis, customer-experience research and hospitality benchmarking**.
 
@@ -21,7 +21,7 @@ The scraper:
 ## Run it
 
 ```bash
-git clone https://github.com/MrRajput007/trip-advisor-web-scrap-and-review-.git
+git clone https://github.com/Alpha-analyst/trip-advisor-web-scrap-and-review-.git
 cd trip-advisor-web-scrap-and-review-
 pip install -r requirements.txt
 python tripadvisor_scraper.py
@@ -42,6 +42,6 @@ Edit the `urls` list in `tripadvisor_scraper.py` to choose which hotels to scrap
 
 ## Author
 
-<a href="https://github.com/MrRajput007"><img src="https://raw.githubusercontent.com/MrRajput007/MrRajput007/main/assets/avatar.png" width="60" align="left" style="margin-right:12px;border-radius:50%" alt="Subhadip Pal"></a>
+<a href="https://github.com/Alpha-analyst"><img src="https://raw.githubusercontent.com/Alpha-analyst/Alpha-analyst/main/assets/avatar.png" width="60" align="left" style="margin-right:12px;border-radius:50%" alt="Subhadip Pal"></a>
 
-**Subhadip Pal**, MBA (Business Analytics & Finance) · [GitHub](https://github.com/MrRajput007)
+**Subhadip Pal**, MBA (Business Analytics & Finance) · [GitHub](https://github.com/Alpha-analyst)
