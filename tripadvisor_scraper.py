@@ -263,5 +263,8 @@ excel_file_name = "hotel_reviews.xlsx"
 df.to_excel(excel_file_name, index=False)
 print(f"All reviews saved to {excel_file_name}")
 
-from google.colab import files
-files.download('hotel_reviews.xlsx')
+try:  # download automatically when running in Google Colab
+    from google.colab import files
+    files.download(excel_file_name)
+except ImportError:
+    pass
