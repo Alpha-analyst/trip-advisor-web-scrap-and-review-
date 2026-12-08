@@ -4,6 +4,8 @@
 ![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-scraping-4B8BBE)
 ![pandas](https://img.shields.io/badge/pandas-data-150458?logo=pandas&logoColor=white)
 
+**▶ Try it now, no install:** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MrRajput007/trip-advisor-web-scrap-and-review-/blob/main/tripadvisor_scraper.ipynb)
+
 A Python scraper that collects guest reviews from TripAdvisor hotel pages and saves them as a clean dataset for **sentiment analysis, customer-experience research and hospitality benchmarking**.
 
 ## What it collects
@@ -39,5 +41,7 @@ Edit the `urls` list in `tripadvisor_scraper.py` to choose which hotels to scrap
 - [ ] A dashboard comparing hotels by rating and sentiment
 
 ## Author
+
+<a href="https://github.com/MrRajput007"><img src="https://raw.githubusercontent.com/MrRajput007/MrRajput007/main/assets/avatar.png" width="60" align="left" style="margin-right:12px;border-radius:50%" alt="Subhadip Pal"></a>
 
 **Subhadip Pal**, MBA (Business Analytics & Finance) · [GitHub](https://github.com/MrRajput007)
