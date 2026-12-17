@@ -1,5 +1,7 @@
 # TripAdvisor Hotel Review Scraper
 
+> This project is **Episode 3: The endless review page** of [Alpha Analyst](https://alpha-analyst.github.io/#ep-tripadvisor-scraper), my portfolio told as a manga.
+
 ![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)
 ![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-scraping-4B8BBE)
 ![pandas](https://img.shields.io/badge/pandas-data-150458?logo=pandas&logoColor=white)
